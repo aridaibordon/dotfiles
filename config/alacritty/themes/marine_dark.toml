@@ -1,0 +1,23 @@
+# Marine Dark Theme
+# Source: https://github.com/ProDeSquare/alacritty-colorschemes/blob/master/themes/marine_dark.yaml
+
+[colors]
+primary.background = '0x002221'
+primary.foreground = '0xe6f8f8'
+
+normal.black = '0x002221'
+normal.red = '0xea3431'
+normal.green = '0x00b6b6'
+normal.yellow = '0xf8b017'
+normal.blue = '0x4894fd'
+normal.magenta = '0xe01dca'
+normal.cyan = '0x1ab2ad'
+normal.white = '0x99dddb'
+
+bright.black = '0x006562'
+bright.red = '0xea3431'
+bright.green = '0x00b6b6'
+bright.yellow = '0xf8b017'
+bright.blue = '0x4894fd'
+bright.magenta = '0xe01dca'
+bright.cyan = '0x1ab2ad'

@@ -1,0 +1,27 @@
+import:
+  - themes/marine_dark.yml
+
+window:
+  opacity: 0.5
+  padding:
+    x: 5
+    y: 5
+  decorations: None
+  decorations_theme_variant: Dark
+  dynamic_title: false
+
+font:
+  normal:
+    family: "RobotoMono Nerd Font"
+  bold:
+    family: "RobotoMono Nerd Font"
+  italic:
+    family: "RobotoMono Nerd Font"
+  bold_italic:
+    family: "RobotoMono Nerd Font"
+  size: 12
+
+cursor:
+  style:
+    shape: Beam
+    blinking: On
